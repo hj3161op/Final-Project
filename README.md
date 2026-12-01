@@ -22,6 +22,7 @@ This is a webpage for a realtor company, where you can learn about us on the hom
 - Made each card keyboard-navigable via Tab with visible focus states
 - Added header instructions so it is clear the cards are clickable
 - Added a checklist for Nielsen's Heuristics
+- Fixed a typo in the nav links where it was trying to go to morg.html instead of mortg.html
 
 # Nielsen's Heuristics (if we go for advance fill as you go, we dont need to do them all right now)
 Visibility of system status:
