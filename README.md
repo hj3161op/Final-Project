@@ -24,6 +24,12 @@ This is a webpage for a realtor company, where you can learn about us on the hom
 - Added a checklist for Nielsen's Heuristics
 - Fixed a typo in the nav links where it was trying to go to morg.html instead of mortg.html
 
+### [12/07/26]
+- Added mortgage autofill and a payment estimate.
+- Added a live home filter and additional headed sections.
+- Updated the home page and project README.
+- Change a little bit of the CSS
+
 # Nielsen's Heuristics (if we go for advance fill as you go, we dont need to do them all right now)
 Visibility of system status:
 Match between system and the real world:
