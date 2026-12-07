@@ -1,19 +1,20 @@
+/* Overall page colors and spacing */
 body {
-    background-color: rgb(190, 75, 75);
-    font-family: "Lapture Display", serif;
+    background-color: #a83f46;
+    color: #ffffff;
+    font-family: "Lapture Display", Georgia, serif;
     line-height: 1.6;
     margin: 20px;
     padding: 5px;
-    border: 6px double #333;
+    border: 6px double #292929;
     border-radius: 15px;
 }
 
-/* styleing for main content*/
 header {
-    background-color: black;
-    color: white;
+    background-color: #1c1c1c;
+    color: #ffffff;
     text-align: center;
-    padding: 1rem;
+    padding: 20px;
     border-radius: 10px;
 }
 
@@ -27,58 +28,77 @@ main {
     margin: 20px auto;
 }
 
-/* Navigation Styles */
-nav ul {
-    display: flex;
-    justify-content: center;
-    gap: 20px;
-    list-style: none;
-    padding: 0;
-    margin: 15px 0 5px 0;
-}
-
+/* Navigation links */
 nav a {
-    background-color: black;
-    color: white;
+    color: #ffffff;
     text-decoration: none;
-    padding: 10px;
+    padding: 8px 12px;
+    margin: 5px 2px;
+    border: 1px solid #efc7c4;
     border-radius: 5px;
-    border: 2px solid white;
     display: inline-block;
 }
 
 nav a:hover {
-    background-color: white;
-    color: black;
+    background-color: #f9e8e3;
+    color: #861f2d;
 }
 
 nav a:focus {
-    outline: 3px solid rgb(255, 255, 255);
+    outline: 3px solid #ffffff;
+    outline-offset: 2px;
 }
 
-/* Listings Grid Container for screen sizes 767px and below */
+/* Headed content areas */
+.intro, .home-guide, .filter-section {
+    background-color: #303030;
+    color: #ffffff;
+    border: 2px solid #1c1c1c;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+main a {
+    color: #fff0c9;
+}
+
+.intro a {
+    font-weight: bold;
+}
+
+.filter-section label {
+    display: inline-block;
+    margin: 5px;
+    font-weight: bold;
+}
+
+.filter-section select {
+    padding: 8px;
+    max-width: 100%;
+}
+
+/* House cards: one column on smaller screens */
 .listings-grid {
     display: grid;
     grid-template-columns: 1fr;
     gap: 20px;
 }
 
-/* Individual Property Card */
 .listing {
     background-color: #333333;
-    color: white;
+    color: #ffffff;
+    border: 3px solid #1c1c1c;
     border-radius: 10px;
-    border: 3px solid black;
     overflow: hidden;
     transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .listing:hover {
     transform: translateY(-4px);
-    box-shadow: 0 8px 16px rgba(255, 255, 255, 0.5);
+    box-shadow: 0 8px 16px rgba(255, 255, 255, 0.35);
 }
 
-/* Full-Card Clickable Link */
 .listing-link {
     display: flex;
     flex-direction: column;
@@ -88,20 +108,18 @@ nav a:focus {
 }
 
 .listing-link:focus {
-    outline: 3px solid rgb(255, 255, 255);
+    outline: 3px solid #fff0c9;
     outline-offset: -3px;
 }
 
-/* Uniform Card Image */
 .listing-img {
     width: 100%;
     aspect-ratio: 16 / 10;
     object-fit: cover;
     display: block;
-    border-bottom: 3px solid black;
+    border-bottom: 3px solid #1c1c1c;
 }
 
-/* Card Text Area */
 .listing-content {
     padding: 20px;
 }
@@ -114,37 +132,53 @@ nav a:focus {
 .listing-content .price {
     margin: 0 0 10px 0;
     font-weight: bold;
-    color: #b6bdff;
+    color: #ffdbb0;
 }
 
 .listing-content p {
     margin: 0;
 }
 
-footer {
-    text-align: center;
-    color: white;
-    margin-top: 20px;
-}
-
-/* Tablet (2 Columns per row for 768px-1199px) */
-@media (min-width: 768px) and (max-width: 1199px) {
+/* Two columns on tablets, three on wider screens */
+@media (min-width: 768px) {
     .listings-grid {
         grid-template-columns: 1fr 1fr;
     }
 }
 
-/* Desktop (3 items per row for 1200px+) */
 @media (min-width: 1200px) {
     .listings-grid {
         grid-template-columns: 1fr 1fr 1fr;
     }
 }
 
+/* Mortgage form and visible keyboard focus */
 form {
     display: flex;
     flex-direction: column;
     gap: 10px;
     margin: 20px auto;
     max-width: 400px;
+}
+
+button, input, select {
+    font: inherit;
+}
+
+button {
+    background-color: #902535;
+    color: #ffffff;
+    border: 0;
+    border-radius: 5px;
+    padding: 10px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #681923;
+}
+
+button:focus, input:focus, select:focus, main a:focus {
+    outline: 3px solid #fff0c9;
+    outline-offset: 2px;
 }

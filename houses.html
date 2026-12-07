@@ -3,21 +3,45 @@
 <head>
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<title>Available Homes | Home Realty</title>
+	<title>Available Homes | MSUM Realty</title>
 	<link rel="stylesheet" href="style.css">
+	<script src="javascript.js" defer></script>
 </head>
 <body>
 	<header>
-		<h1 id="company-name">Home Realty</h1>
+		<h1 id="company-name">MSUM Realty</h1>
 		<nav aria-label="Main navigation">
 			<a href="home.html">Home</a> |
 			<a href="houses.html">Available Homes</a> |
 			<a href="mortg.html">Mortgage Calculator</a>
 		</nav>
-		<h2>These are our available homes click on one to view mortgage details</h2>
 	</header>
 
-	<main class="listings-grid">
+    <main>
+        <section class="filter-section" aria-labelledby="filter-heading">
+            <h2 id="filter-heading">Find a home</h2>
+            <p>Choose a maximum price and minimum number of bedrooms to narrow the listings.</p>
+            <label for="max-price">Maximum price:</label>
+            <select id="max-price">
+                <option value="0">Any price</option>
+                <option value="250000">$250,000</option>
+                <option value="500000">$500,000</option>
+                <option value="1000000">$1,000,000</option>
+                <option value="3000000">$3,000,000</option>
+            </select>
+            <label for="min-beds">Minimum bedrooms:</label>
+            <select id="min-beds">
+                <option value="0">Any number</option>
+                <option value="2">2 bedrooms</option>
+                <option value="3">3 bedrooms</option>
+                <option value="4">4 bedrooms</option>
+                <option value="6">6 bedrooms</option>
+            </select>
+        </section>
+        <section aria-labelledby="listings-heading">
+            <h2 id="listings-heading">Available homes</h2>
+            <p>Select a home to estimate its mortgage payment.</p>
+            <div class="listings-grid">
 		<article class="listing" data-type="cottage" data-price="325000" data-beds="2">
 			<a href="mortg.html?name=Red+Door+Coastal+Cottage&price=325000&beds=2&baths=1&sqft=1100&img=Images/cottage.jpg" class="listing-link">
 				<img src="Images/cottage.jpg" alt="Whitewashed stone cottage with bright red doors and window trim on a grassy field" class="listing-img">
@@ -83,6 +107,8 @@
 				</div>
 			</a>
 		</article>
-	</main>
+            </div>
+        </section>
+    </main>
 </body>
 </html>
