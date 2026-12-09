@@ -138,6 +138,16 @@ main a {
 .listing-content p {
     margin: 0;
 }
+.click-note {
+    background-color: #303030;
+    border: 2px solid #fff0c9;
+    color: #fff0c9;
+    font-weight: bold;
+    padding: 12px;
+    border-radius: 8px;
+    text-align: center;
+    margin-bottom: 20px;
+}
 
 /* Two columns on tablets, three on wider screens */
 @media (min-width: 768px) {
